@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Cadastro e Lista de Alunos</h1>
+
+
+    <fieldset>
+
+        <form id="form-aluno">
+            <input type="text" id="nome" placeholder="Nome" required>
+            <input type="text" id="cidade" placeholder="Cidade" required>
+            <input type="text" id="telefone" placeholder="Telefone" required>
+            <input type="url" id="foto" placeholder="URL da Foto" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+
+    </fieldset>
+
+    <br><br>
+
+    <h1>Lista de Contatos</h1>
+
+    <main id="container-alunos">
+        <p>Carregando alunos...</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
